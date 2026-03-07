@@ -24,4 +24,10 @@ public class UserController {
     public List<User> getUsers() {
         return service.getAllUsers();
     }
+
+    @GetMapping("/{id}")
+    public User getUser(@PathVariable Long id) {
+        System.out.println(id);
+        return service.getUser(id);
+    }
 }
